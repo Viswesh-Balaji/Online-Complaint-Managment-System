@@ -1,0 +1,19 @@
+--- MongoDB Check ---
+Total Users: 6
+Total Complaints: 10
+
+Authorities in DB:
+- Sarah Authority (authority@cisco.com), Dept: undefined
+- Viswesh Balaji (visweshbalajivs@gmail.com), Dept: undefined
+
+Complaints in DB (all):
+- Severe Pothole on Main Street, Dept: Public Works, Citizen: John Citizen
+- Garbage Collection Missed, Dept: Sanitation, Citizen: John Citizen
+- Broken Traffic Light, Dept: Traffic, Citizen: John Citizen
+- Noise Disturbance after Midnight, Dept: Law Enforcement, Citizen: John Citizen
+- Water Pipe Burst, Dept: Public Works, Citizen: John Citizen
+- Illegal Dumping in Park, Dept: Sanitation, Citizen: John Citizen
+- Missing Road Signs, Dept: Traffic, Citizen: John Citizen
+- Vandalism on Public Property, Dept: Law Enforcement, Citizen: John Citizen
+- Blocked Storm Drains, Dept: Public Works, Citizen: John Citizen
+- Abandoned Vehicle, Dept: Traffic, Citizen: John Citizen

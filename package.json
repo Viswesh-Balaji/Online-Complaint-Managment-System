@@ -1,0 +1,14 @@
+{
+  "name": "online-complaint-management-system",
+  "version": "1.0.0",
+  "description": "Unified runner for MERN stack application",
+  "main": "server/server.js",
+  "scripts": {
+    "server": "npm run dev --prefix server",
+    "client": "npm run dev --prefix client",
+    "dev": "concurrently \"npm run server\" \"npm run client\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
